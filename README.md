@@ -19,6 +19,4 @@ this project was primarily inspired by Hohenheim from Limbus Company, especially
 
 
 
-<img width="503" height="531" alt="image" src="https://tenor.com/sytYUi5Vcbj.gif" /> <br/>
-
-
+<img width="503" height="531" alt="image" src="https://tenor.com/view/hohenheim-hohenheim-lcb-limbus-company-hohenheim-limbus-company-lce-gif-15436605826470232551" /> <br/>
