@@ -1,6 +1,10 @@
 # Limbus Hacker Card
-a hacker card made for hack club advent! inspired by Limbus Company by Project Moon (pls play its so damn good) <br/>
+a hacker card made for hack club advent! inspired by Limbus Company by Project Moon <br/>
+> (pls play limbus company its so damn good) <br/>
+
 this hacker card contains an NFC chip and an antenna, lighting up a small LED on the pcb whenever a phone is held nearby. it also serves as a small business card that has my socials and contacts :3 <br/>
+
+this project was primarily inspired by Hohenheim from Limbus Company, especially his main design during intervallo v! ive been a fan of pm for a while, so when i was thinking of ideas for my hacker card, my mind went to the LCB badges each sinner has, then leading to the hottie that is hohenheim <br/>
 
 ## schematic
 <img width="589" height="504" alt="image" src="https://github.com/user-attachments/assets/90a4dab6-6629-4eed-b00e-3e2b21bab806" /> <br/>
