@@ -23,9 +23,9 @@ this project was primarily inspired by Hohenheim from Limbus Company, especially
 the BOM can be found in the production folder under bom.csv! <br/>
 as of 12/17/26, the expected price of 2 cards w/ PCBA is about $16.08 before shipping+tax <br/>
 
-| Part/Designator | Footprint                            | Quantity | Value          | LCSC Part # |
+| Part/Designator | Footprint                            | Quantity | Price          | LCSC Part # |
 |------------|--------------------------------------|----------|----------------|-------------|
-| 220nF Capacitor (C1)         | 0603                                 | 1        | 220n           | C21120            |
-| LED         | 0805                                 | 1        | LED            | C2297            |
-| 47 ohm Resistor         | 0603                                 | 1        | 47             | C23182            |
-| NT3H2111W0FHKH NFC Chip         | NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm | 1        | NT3H2111W0FHKH | C710403     |
+| 220nF Capacitor (C1)         | 0603                                 | 1        | $0.0156           | C21120            |
+| LED         | 0805                                 | 1        | $0.0326            | C2297            |
+| 47 ohm Resistor         | 0603                                 | 1        | $0.0030             | C23182            |
+| NT3H2111W0FHKH NFC Chip         | NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm | 1        | $1.1002 | C710403     |
