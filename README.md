@@ -5,6 +5,8 @@ a hacker card made for hack club advent! inspired by Limbus Company by Project M
 this hacker card contains an NFC chip and an antenna, lighting up a small LED on the pcb whenever a phone is held nearby. it also serves as a small business card that has my socials and contacts :3 <br/>
 
 this project was primarily inspired by Hohenheim from Limbus Company, especially his main design during intervallo v! ive been a fan of pm for a while, so when i was thinking of ideas for my hacker card, my mind went to the LCB badges each sinner has, then leading to the hottie that is hohenheim <br/>
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/640e9072-f9d4-4831-a3ac-13c810fb7a8e" /> <br/>
+
 
 ## schematic
 <img width="589" height="504" alt="image" src="https://github.com/user-attachments/assets/90a4dab6-6629-4eed-b00e-3e2b21bab806" /> <br/>
@@ -19,4 +21,3 @@ this project was primarily inspired by Hohenheim from Limbus Company, especially
 
 
 
-<img width="503" height="531" alt="image" src="https://tenor.com/view/hohenheim-hohenheim-lcb-limbus-company-hohenheim-limbus-company-lce-gif-15436605826470232551" /> <br/>
